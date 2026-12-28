@@ -1,0 +1,10 @@
+{
+  "name": "gisela-marins",
+  "private": true,
+  "scripts": {
+    "dev": "vite site --open"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

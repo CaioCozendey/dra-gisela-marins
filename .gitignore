@@ -1,0 +1,15 @@
+# dependências
+node_modules/
+
+# Python (gerar.py)
+__pycache__/
+
+# variáveis de ambiente
+.env
+
+# logs
+*.log
+
+# sistema
+.DS_Store
+Thumbs.db
