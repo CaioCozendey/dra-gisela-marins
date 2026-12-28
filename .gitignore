@@ -1,13 +1,13 @@
 # dependências
 node_modules/
 
-# Python (gerar.py)
-__pycache__/
+# build
+dist/
+.vite/
 
-# variáveis de ambiente
+# ambiente e logs
 .env
-
-# logs
+.env.*
 *.log
 
 # sistema
